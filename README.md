@@ -1,6 +1,6 @@
 ## Hi, I'm Kuldeep Maurya 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Blad-of-despair&layout=compact&theme=tokyonight&hide_border=false)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Blad-of-despair&layout=compact&langs_count=6&theme=synthwave)
 
 > [!TIP]
 > Full-stack developer building web applications with React, Next.js, and Node.js. I focus on clean interfaces, reliable APIs, and AI-powered workflows. Open to full-time and internship opportunities.
